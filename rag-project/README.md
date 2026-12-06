@@ -201,8 +201,6 @@ Response:
 
 ## Resume Bullet Points
 
-*(Use these as-is on your resume)*
-
 > - Architected an end-to-end RAG pipeline ingesting PDFs via pdfplumber, chunking with 512-word sliding windows and sentence-boundary snapping, and indexing 384-dim sentence-transformer embeddings in a FAISS flat index for exact cosine retrieval
 > - Built a FastAPI backend with `/ingest`, `/query`, and SSE streaming `/query/stream` endpoints; implemented similarity thresholding (>0.25) to filter low-quality context before LLM generation, reducing hallucination
 > - Integrated Groq LLM (llama-3.1-8b-instant) for grounded answer generation with page-level source citations; achieved sub-400ms end-to-end latency on 200-page documents with <5ms FAISS retrieval
